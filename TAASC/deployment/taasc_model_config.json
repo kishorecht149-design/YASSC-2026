@@ -1,0 +1,32 @@
+{
+    "project": {
+        "name": "TAASC",
+        "full_name": "Transient Astronomical Anomaly Search & Classification"
+    },
+    "model": {
+        "type": "Variational Autoencoder",
+        "checkpoint": "taasc_vae_best.pth",
+        "epoch": 29,
+        "latent_dimension": 64,
+        "input_height": 128,
+        "input_width": 128,
+        "input_channels": 1,
+        "parameters": 4540225,
+        "validation_loss": 0.007810343140070992
+    },
+    "deployment": {
+        "device": "cpu",
+        "inference_verified": true,
+        "input_format": "128x128 grayscale",
+        "output": [
+            "64-dimensional latent representation",
+            "reconstructed image",
+            "reconstruction error"
+        ]
+    },
+    "scientific_status": {
+        "training": "completed",
+        "model_locked": true,
+        "retraining_required": false
+    }
+}

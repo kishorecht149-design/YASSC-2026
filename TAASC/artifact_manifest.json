@@ -1,0 +1,102 @@
+[
+  {
+    "path": "data/README.md",
+    "size_bytes": 352,
+    "sha256": "8a2234657dcc7558e4488e53d3b5419ae6dce91780e209080d8ad9254c79b4da"
+  },
+  {
+    "path": "TAASC/deployment/taasc_model_config.json",
+    "size_bytes": 875,
+    "sha256": "7c59fbfd7f6010b4eed77df121b8443f04b03a2821818946b59b34193074f35c"
+  },
+  {
+    "path": "TAASC/deployment/README.txt",
+    "size_bytes": 829,
+    "sha256": "5c099b86092c63c6b610ca7828d4c1d371e6424f62f77a6eef643b2934f510a3"
+  },
+  {
+    "path": "TAASC/model/taasc_vae_best.pth",
+    "size_bytes": 18169597,
+    "sha256": "9ab48256bd12a04c2e61daf9d9ced37f2c7d68085c20af81f10c21918bf0e7d0"
+  },
+  {
+    "path": "TAASC/research/morphology/TAASC_82_EXCLUSIVE_MORPHOLOGY_DIAGNOSTIC.csv",
+    "size_bytes": 26615,
+    "sha256": "cc03ad3ac32fdf10d5bcffeaeffa6013ab86d571f508175b830caadadaa31ff2"
+  },
+  {
+    "path": "TAASC/research/results/TAASC_10K_CORRECTED_MAHALANOBIS.csv",
+    "size_bytes": 502752,
+    "sha256": "009011f11daffa20bcc62be22946fc9e9c779f1308944161c238db96100c1780"
+  },
+  {
+    "path": "TAASC/research/results/TAASC_10K_MAHALANOBIS_REAL_MULTISURVEY.csv",
+    "size_bytes": 503246,
+    "sha256": "a6f866ace086d200707279532bf837b3c511f626a5247e8a8921947e7562d7e8"
+  },
+  {
+    "path": "TAASC/research/results/TAASC_V1_FINAL_REAL_10K_COMPARISON.csv",
+    "size_bytes": 2530746,
+    "sha256": "2f0bfb70db471902c36e36ddbed5b677ed743f4b6b9d083ed533c03679277d40"
+  },
+  {
+    "path": "TAASC/research/results/TAASC_10K_HANI_VS_MAHALANOBIS.csv",
+    "size_bytes": 1448901,
+    "sha256": "f9d3e28976ef6400885178f44aa66e58aac7492b5da147613946db797848c006"
+  },
+  {
+    "path": "TAASC/research/results/taasc_vae_history.json",
+    "size_bytes": 10655,
+    "sha256": "e858f27032ce8a96262d5f0788eec204b561f6cecef5f0a6db95c210045a08f4"
+  },
+  {
+    "path": "TAASC/research/candidate_analysis/TAASC_V1_FINAL_TOP1000.csv",
+    "size_bytes": 265703,
+    "sha256": "3927e1b7c192520dd23ba719f15fa248db93755e9f0d8f1ef7cb5a8862834799"
+  },
+  {
+    "path": "TAASC/research/candidate_analysis/TAASC_10K_HANI_TOP100.csv",
+    "size_bytes": 15646,
+    "sha256": "296243e0641fbd164096decd1da16e7f6074cdb1c65ad46b8dcadf22021010d7"
+  },
+  {
+    "path": "TAASC/research/candidate_analysis/TAASC_10K_HANI_EXCLUSIVE_CANDIDATES.csv",
+    "size_bytes": 6531,
+    "sha256": "2feb4a2b399a785f440d57b6e9fbff8225ea589d25333208325552fcacb275b5"
+  },
+  {
+    "path": "TAASC/research/figures/TAASC_INJECTION_RECALL_COMPARISON_FINAL.png",
+    "size_bytes": 111779,
+    "sha256": "7dfa1b0277dbd8ad10056a1281bfd28ac64f38a68a0451d3dfc6901b00571da9"
+  },
+  {
+    "path": "TAASC/research/figures/TAASC_V2_V1_V2_RANK_COMPARISON.png",
+    "size_bytes": 136923,
+    "sha256": "fe167478a48e4ba5bc9914f8d09f4e6020f7445b5ec83424de2324d61d9f1d52"
+  },
+  {
+    "path": "TAASC/research/figures/TAASC_82_EXCLUSIVE_MORPHOLOGY_COMPARISON.png",
+    "size_bytes": 1559369,
+    "sha256": "c37e626d7bc52da810e07642a2aabba9a098ed3e348a6c8c509d6b285aa1017a"
+  },
+  {
+    "path": "TAASC/research/figures/taasc_top100_morphology_validation.png",
+    "size_bytes": 1342194,
+    "sha256": "d771b55d287aabe15ad171afc35c258f102d89eca6807dea86e96b1a3c4118eb"
+  },
+  {
+    "path": "TAASC/research/figures/taasc_final_discovery_candidates.png",
+    "size_bytes": 114862,
+    "sha256": "dd9b7c1ade28f04bafd3b25cb855016213734e2c0d1c67e0f16090fb853e94cd"
+  },
+  {
+    "path": "TAASC/research/figures/TAASC_INJECTION_PRECISION_COMPARISON_FINAL.png",
+    "size_bytes": 156256,
+    "sha256": "16bea01c8145ae5db7c46c1fb5dfc19cd15fe0d457ee38544d3d5ec309e459cc"
+  },
+  {
+    "path": "TAASC/research/figures/TAASC_10K_HANI_MAHALANOBIS_VISUAL_COMPARISON.png",
+    "size_bytes": 4002924,
+    "sha256": "b9279b73e4181bad8b54efa45e4f195d8bb3b854ef79d4820667cb28efc92d39"
+  }
+]
